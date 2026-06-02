@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\bin\Debug\RingwormSimulation.exe.config
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\bin\Debug\RingwormSimulation.exe
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\bin\Debug\RingwormSimulation.pdb
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\MainWindow.baml
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\MainWindow.g.cs
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\App.g.cs
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation_MarkupCompile.cache
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation.g.resources
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation.Properties.Resources.resources
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation.exe
+C:\Users\Admin\Desktop\ООП\RingwormSimulation\RingwormSimulation\obj\Debug\RingwormSimulation.pdb
